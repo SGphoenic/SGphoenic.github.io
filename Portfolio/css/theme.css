@@ -78,6 +78,23 @@ h3,
 }
 
 /* ---------- About Me ---------- */
+/* Grid so panels grow with their text instead of spilling out */
+.container:has(#Skills) {
+	display: grid;
+	grid-template-columns: minmax(220px, 300px) minmax(0, 1fr);
+	align-items: start;
+	align-content: start;
+	padding-bottom: 12vh;
+}
+
+.container:has(#Skills) > * {
+	width: auto;
+	height: auto;
+	max-height: none;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
 #Skills,
 #Info {
 	background-color: var(--panel);
@@ -87,9 +104,6 @@ h3,
 	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
-#Skills {
-	min-width: 230px;
-}
 
 #Skills h2,
 #Info h2 {
@@ -355,6 +369,23 @@ footer h1::before {
 	box-shadow: 0 0 12px var(--accent);
 }
 
+/* About Me: stack the panels on narrower screens, About text first */
+@media (max-width: 760px) {
+	.container:has(#Skills) {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.container:has(#Skills) #Info {
+		order: -1;
+	}
+
+	#Skills ul {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+		gap: 0 8px;
+	}
+}
+
 /* The collapse button is only needed on phones */
 @media (min-width: 541px) {
 	.tabNav .dropBtn {
@@ -385,10 +416,6 @@ footer h1::before {
 		gap: 8px;
 	}
 
-	#Skills,
-	#Info {
-		width: 100%;
-	}
 
 	.tabNav {
 		width: 100%;
