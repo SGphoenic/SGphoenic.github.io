@@ -24,7 +24,7 @@ function toggleNav()
     {
         if (navOptions[i].style.display == "none")
         {
-            navOptions[i].style.display = "block";
+            navOptions[i].style.display = "";
         }
         else
         {
@@ -34,5 +34,29 @@ function toggleNav()
             }
         }
     }
+    var tabNav = document.querySelector(".tabNav");
+    var collapsed = false;
+    for (var j = 0; j < navOptions.length; j++)
+    {
+        if (navOptions[j].style.display == "none") { collapsed = true; }
+    }
+    if (tabNav) { tabNav.classList.toggle("collapsed", collapsed); }
 }
 if (window.innerWidth <= 540) { toggleNav(); }
+
+// Library filter chips (All / Games / Web)
+var chips = document.querySelectorAll(".chip");
+for (var c = 0; c < chips.length; c++)
+{
+    chips[c].addEventListener("click", function ()
+    {
+        var filter = this.getAttribute("data-filter");
+        for (var k = 0; k < chips.length; k++) { chips[k].classList.toggle("active", chips[k] === this); }
+        var rows = document.getElementsByClassName("tabBtn");
+        for (var r = 0; r < rows.length; r++)
+        {
+            var show = filter === "all" || rows[r].getAttribute("data-kind") === filter;
+            rows[r].classList.toggle("filtered-out", !show);
+        }
+    });
+}

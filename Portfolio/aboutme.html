@@ -3,57 +3,32 @@
 <head>
     <title>About Me</title>
     <link href="css/style.css" rel="stylesheet">
+    <link href="css/theme.css" rel="stylesheet">
+    <script src="script/data.js" defer></script>
+    <script src="script/render.js" defer></script>
     <!--Stuff-->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
     <nav class="header">
+        <a class="brand" href="index.html"><img src="images/profile_small.jpg" alt=""><span>Ashley Ann</span></a>
         <input class="menu-btn" type="checkbox" id="menu-btn">
-        <label class="menu-icon" for="menu-btn"><span class="navicon"></span></label>
+        <label class="menu-icon" for="menu-btn" aria-label="Menu"><span class="navicon"></span></label>
         <ul class="menu">
-            <li><a href="index.html">       Home        </a></li>
-            <li><a href="showcase.html">    Showcase    </a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutme.html" aria-current="page">About Me</a></li>
+            <li><a href="showcase.html">Showcase</a></li>
+            <li class="socials">
+                <a href="https://globalgamejam.org/users/ak24" target="_blank" rel="noopener"><img src="images/ggj.png" alt="View my GGJ projects"></a>
+                <a href="https://www.linkedin.com/in/ashley-k-123aa7321/4" target="_blank" rel="noopener"><img src="images/linkedIn.png" alt="Follow me on LinkedIn"></a>
+            </li>
         </ul>
     </nav>
     <div class="container">
-        <div id="Skills">
-            <h2>Skills</h2>
-            <h4>Programming Languages</h4>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>C++</li>
-                <li>C#</li>
-                <li>Java</li>
-                <li>Python</li>
-                <li>MySQL</li>
-                <li>PHP</li>
-            </ul>
-            <h4>Softwares</h4>
-            <ul>
-                <li>Unity</li>
-                <li>Unreal</li>
-                <li>Android Studio</li>
-                <li>MySQL Workbench</li>
-                <li>Amazon Web Services</li>
-                <li>Excel</li>
-                <li>Powerpoint</li>
-                <li>Word</li>
-            </ul>
-        </div>
-        <div id="Info">
-            <h2>About me</h2>
-            <p>
-                Hello. My name is Ashley.
-                <br />
-                I am currently studying my diploma in Game Development and Technology.
-                <br />
-                <br />
-                I enjoy making games from scratch as I get to learn and build systems and mechanics from the beginning to the end.
-            </p>
-        </div>
+        <!-- Skills and About text come from script/data.js -->
+        <div id="Skills"></div>
+        <div id="Info"></div>
     </div>
     <footer>
         <h1>About Me</h1>
