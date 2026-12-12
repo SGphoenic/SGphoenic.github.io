@@ -1,233 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <title>Showcase</title>
+    <!--Stuff-->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Showcase</title>
-    <link href="css/style.css" rel="stylesheet">
     <script src="script/script.js" defer></script>
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/theme.css" rel="stylesheet">
 </head>
-<body id="showcase">
-    <div class="app">
-        <aside class="sidebar">
-            <nav class="panel main-nav" aria-label="Main">
-                <a class="brand" href="index.html"><span class="brand-mark">AA</span><span class="brand-name">Ashley Ann</span></a>
-                <ul>
-                <li><a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg><span>Home</span></a></li>
-                <li><a href="aboutme.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.5-9 5.5V22h18v-2.5C21 16.5 17 14 12 14z"/></svg><span>About Me</span></a></li>
-                <li><a href="showcase.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></svg><span>Showcase</span></a></li>
-                </ul>
-            </nav>
-            <section class="panel library" aria-label="Projects">
-                <h2 class="library-title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h2v18H4zm5 0h2v18H9zm5.5 1.3 1.9-.7 5.6 16.1-1.9.7z"/></svg><span>Your Library</span></h2>
-                <ul class="library-list">
-                <li><a href="showcase.html#WebP" data-project-link="WebP"><span class="thumb"><img src="images/webp1.jpg" alt="" loading="lazy"></span><span class="lib-text"><strong>Web Publishing</strong><small>Group project</small></span></a></li>
-                <li><a href="showcase.html#Dsn2" data-project-link="Dsn2"><span class="thumb tile t-1">DB</span><span class="lib-text"><strong>Database and Server Networking</strong><small>Solo project</small></span></a></li>
-                <li><a href="showcase.html#WebDev1" data-project-link="WebDev1"><span class="thumb"><img src="images/webDev.jpg" alt="" loading="lazy"></span><span class="lib-text"><strong>Web Development 1</strong><small>Solo project</small></span></a></li>
-                <li><a href="showcase.html#WebDev2" data-project-link="WebDev2"><span class="thumb tile t-2">JS</span><span class="lib-text"><strong>Web Development 2</strong><small>Solo project</small></span></a></li>
-                <li><a href="showcase.html#2D1" data-project-link="2D1"><span class="thumb"><img src="images/2dgen1.jpg" alt="" loading="lazy"></span><span class="lib-text"><strong>2D Game Engine 1</strong><small>Solo project</small></span></a></li>
-                <li><a href="showcase.html#2D2" data-project-link="2D2"><span class="thumb"><img src="images/2dgen2.jpg" alt="" loading="lazy"></span><span class="lib-text"><strong>2D Game Engine 2</strong><small>Solo project</small></span></a></li>
-                <li><a href="showcase.html#2DGameProject" data-project-link="2DGameProject"><span class="thumb"><img src="images/2dproj.jpg" alt="" loading="lazy"></span><span class="lib-text"><strong>2D Game Project</strong><small>Group project</small></span></a></li>
-                <li><a href="showcase.html#3DGameProject" data-project-link="3DGameProject"><span class="thumb tile t-3">3D</span><span class="lib-text"><strong>3D Game Project</strong><small>Group project</small></span></a></li>
-                <li><a href="showcase.html#FYP" data-project-link="FYP"><span class="thumb tile t-4">FYP</span><span class="lib-text"><strong>Final Year Project</strong><small>Vestige</small></span></a></li>
-                </ul>
-            </section>
-        </aside>
-        <main class="main" id="main">
-            <header class="hero hero-teal">
-                <span class="hero-art tile t-1 big"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></svg></span>
-                <div class="hero-text">
-                    <span class="eyebrow">Playlist</span>
-                    <h1>Showcase</h1>
-                    <p class="meta">Ashley Ann &middot; 9 projects</p>
-                </div>
-            </header>
-            <div class="content">
-                <div class="grid" id="projectGrid">
-                    <a class="card" href="#WebP" data-project="WebP">
-                        <div class="cover-wrap"><span class="cover"><img src="images/webp1.jpg" alt="" loading="lazy"></span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>Web Publishing</strong>
-                        <small>Group project</small>
-                    </a>
-                    <a class="card" href="#Dsn2" data-project="Dsn2">
-                        <div class="cover-wrap"><span class="cover tile t-1">DB</span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>Database and Server Networking</strong>
-                        <small>Solo project</small>
-                    </a>
-                    <a class="card" href="#WebDev1" data-project="WebDev1">
-                        <div class="cover-wrap"><span class="cover"><img src="images/webDev.jpg" alt="" loading="lazy"></span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>Web Development 1</strong>
-                        <small>Solo project</small>
-                    </a>
-                    <a class="card" href="#WebDev2" data-project="WebDev2">
-                        <div class="cover-wrap"><span class="cover tile t-2">JS</span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>Web Development 2</strong>
-                        <small>Solo project</small>
-                    </a>
-                    <a class="card" href="#2D1" data-project="2D1">
-                        <div class="cover-wrap"><span class="cover"><img src="images/2dgen1.jpg" alt="" loading="lazy"></span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>2D Game Engine 1</strong>
-                        <small>Solo project</small>
-                    </a>
-                    <a class="card" href="#2D2" data-project="2D2">
-                        <div class="cover-wrap"><span class="cover"><img src="images/2dgen2.jpg" alt="" loading="lazy"></span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>2D Game Engine 2</strong>
-                        <small>Solo project</small>
-                    </a>
-                    <a class="card" href="#2DGameProject" data-project="2DGameProject">
-                        <div class="cover-wrap"><span class="cover"><img src="images/2dproj.jpg" alt="" loading="lazy"></span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>2D Game Project</strong>
-                        <small>Group project</small>
-                    </a>
-                    <a class="card" href="#3DGameProject" data-project="3DGameProject">
-                        <div class="cover-wrap"><span class="cover tile t-3">3D</span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>3D Game Project</strong>
-                        <small>Group project</small>
-                    </a>
-                    <a class="card" href="#FYP" data-project="FYP">
-                        <div class="cover-wrap"><span class="cover tile t-4">FYP</span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>Final Year Project</strong>
-                        <small>Vestige</small>
-                    </a>
-                </div>
-                <div id="projectDetail">
-            <article id="WebP" class="tabContent project" data-title="Web Publishing" data-sub="Group project">
-                <h2>Web Publishing Assignment 2</h2>
-                <div class="gallery">
-                    <img src="images/webp1.jpg" alt="screenshot 1">
-                    <img src="images/webp2.jpg" alt="screenshot 2">
-                    <img src="images/webp3.jpg" alt="screenshot 3">
-                    <img src="images/webp4.jpg" alt="screenshot 4">
-                    <img src="images/webp5.jpg" alt="screenshot 5">
-                </div>
-                <p> We were tasked to work in groups of 5 to create a website for a non-existent or currently existing company.</p>
-                <p>My group created a false company to target on, the objective was to create a website that allowed consumers to order from nearby branches for delivery or prior to visiting a branch.</p>
-                <h3>My Contributions</h3>
-                <ul>
-                    <li>
-                        Order webpage
-                        <ul>
-                            <li>Main order page, where the consumer can view the different items that they can order</li>
-                            <li>Check-out page, where the consumer can view the total cost of the selected items</li>
-                            <li>Payment page, where the consumer selects if they are eating in or want delivery</li>
-                        </ul>
-                    </li>
-                    <li>
-                        Navigation Bar
-                        <ul>
-                            <li>Allowed the consumer to navigate between each webpage</li>
-                        </ul>
-                    </li>
-                </ul>
-            </article>
-            <article id="Dsn2" class="tabContent project" data-title="Database and Server Networking" data-sub="Solo project">
-                <h2>Database and Server Networking Assignment 2</h2>
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/-WO5E5OIoO0?si=2FAMnwexfE2aZos_" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                <p>This is an individual assignment where we had to make an online quiz game that is linked to Amazon Web Sevices (AWS) Database</p>
-                <h2>Programming Lanuages</h2>
-                <ul>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>MySQL</li>
-                    <li>PHP</li>
-                </ul>
-            </article>
-            <article id="WebDev1" class="tabContent project" data-title="Web Development 1" data-sub="Solo project">
-                <h2>Web Development Assignment 1</h2>
-                <div class="gallery">
-                    <img src="images/webDev.jpg" alt="screenshot 1">
-                </div>
-                <p>This was an individual assignment where we were tasked to create a personal website using only HTML and CSS</p>
-            </article>
-            <article id="WebDev2" class="tabContent project" data-title="Web Development 2" data-sub="Solo project">
-                <h2>Web Development Assignment 2</h2>
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/w5HXjeteQ5o?si=1A8p6dgebTXTfD4P" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                <p>This was an individual assignment where we had to make an interactive JavaScript website that had only one webpage</p>
-            </article>
-            <article id="2D1" class="tabContent project" data-title="2D Game Engine 1" data-sub="Solo project">
-                <h2>2D Game Engine Application Assignment 1</h2>
-                <div class="gallery">
-                    <img src="images/2dgen1.jpg" alt="screenshot 1">
-                    <img src="images/2dgen1_1.jpg" alt="screenshot 2">
-                </div>
-                <p>This was an individual assignment where we were tasked to create an isometric game</p>
-            </article>
-            <article id="2D2" class="tabContent project" data-title="2D Game Engine 2" data-sub="Solo project">
-                <h2>2D Game Engine Application Assignment 2</h2>
-                <div class="gallery">
-                    <img src="images/2dgen2.jpg" alt="screenshot 1">
-                </div>
-                <p>This was an individual assignment where we were tasked to create a platformer RPG game</p>
-            </article>
-            <article id="2DGameProject" class="tabContent project" data-title="2D Game Project" data-sub="Group project">
-                <h2>2D Game Project</h2>
-                <div class="gallery">
-                    <img src="images/2dproj.jpg" alt="screenshot 1">
-                    <img src="images/2dproj1.jpg" alt="screenshot 2">
-                </div>
-                <p>This was a group studio project. We were given 2 weeks to create a game that spread awareness on a given topic</p>
-                <h3>My Contributions</h3>
-                <ul>
-                    <li>Inventory System</li>
-                    <li>Crafting System</li>
-                    <li>Loading Screen</li>
-                    <li>Login System</li>
-                </ul>
-            </article>
-            <article id="3DGameProject" class="tabContent project" data-title="3D Game Project" data-sub="Group project">
-                <h2>3D Game Project</h2>
-                <video width="560" height="315" controls>
-                    <source src="images/WIU4_GameTrailer.mp4" type="video/mp4">
-                </video>
-                <p>This was a group studio project, we were given 2 weeks to create a survival game.</p>
-                <h3>My Contributions</h3>
-                <ul>
-                    <li>Inventory and player hotbar</li>
-                    <li>Crafting</li>
-                    <li>Dialogue</li>
-                    <li>Quest</li>
-                </ul>
-            </article>
-            <article id="FYP" class="tabContent project" data-title="Final Year Project" data-sub="Vestige">
-                <h2>Final Year Project</h2>
-                <video width="560" height="315" controls>
-                    <source src="images/Vestige.mp4" type="video/mp4">
-                </video>
-                <p>For my Final Year Project (FYP), I was assigned to work in a group of 6 students to participate in a compeition while using Unreal Engine. Thus, Vestige, a horror puzzle game, was made within the span of 12 weeks.</p>
-                <h3>My Contributions</h3>
-                <ul>
-                    <li>Inventory and player hotbar</li>
-                    <li>Environment Interactables</li>
-                    <li>Dialogue</li>
-                    <li>Player Diary</li>
-                    <li>Puzzle System</li>
-                    <li>Main Game HUD UI</li>
-                </ul>
-            </article>
-                </div>
+<body>
+    <nav class="header">
+        <input class="menu-btn" type="checkbox" id="menu-btn">
+        <label class="menu-icon" for="menu-btn"><span class="navicon"></span></label>
+        <ul class="menu">
+            <li><a href="index.html">       Home        </a></li>
+            <li><a href="aboutme.html">     About Me    </a></li>
+        </ul>
+    </nav>
+    <div class="container" style="padding: 0px;">
+        <div class="tabNav">
+            <div class="navTable">
+                <button class="tabBtn" onclick="openTab(event, 'WebP')" id="defaultOpen">   Web Publishing                  </button>
+                <button class="tabBtn" onclick="openTab(event, 'Dsn2')">                    Database and Sever Networking   </button>
+                <button class="tabBtn" onclick="openTab(event, 'WebDev1')">                 Web Development 1               </button>
+                <button class="tabBtn" onclick="openTab(event, 'WebDev2')">                 Web Development 2               </button>
+                <button class="tabBtn" onclick="openTab(event, '2D1')">                     2D Game Engine 1                </button>
+                <button class="tabBtn" onclick="openTab(event, '2D2')">                     2D Game Engine 2                </button>
+                <button class="tabBtn" onclick="openTab(event, '2DGameProject')">           2D Game Project                 </button>
+                <button class="tabBtn" onclick="openTab(event, '3DGameProject')">           3D Game Project                 </button>
+                <button class="tabBtn" onclick="openTab(event, 'FYP')">                     Final Year Project              </button>
             </div>
-        </main>
-        <footer class="player">
-            <div class="now-playing">
-                <img src="images/profile_small.jpg" alt="">
-                <div>
-                    <strong id="np-title">Ashley Ann</strong>
-                    <small id="np-sub">Game Development and Technology</small>
-                </div>
-            </div>
-            <div class="controls">
-                <div class="buttons">
-                    <button type="button" class="ctrl" id="prevBtn" aria-label="Previous"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zm3.5 7L19 5v14z"/></svg></button>
-                    <button type="button" class="ctrl ctrl-main" id="playBtn" aria-label="Play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>
-                    <button type="button" class="ctrl" id="nextBtn" aria-label="Next"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM5 5l9.5 7L5 19z"/></svg></button>
-                </div>
-                <div class="progress" aria-hidden="true"><span id="progressFill"></span></div>
-            </div>
-            <div class="socials">
-                <a href="https://globalgamejam.org/users/ak24" target="_blank" rel="noopener"><img src="images/ggj.png" alt="View my GGJ projects"></a>
-                <a href="https://www.linkedin.com/in/ashley-k-123aa7321/4" target="_blank" rel="noopener"><img src="images/linkedIn.png" alt="Follow me on LinkedIn"></a>
-            </div>
-        </footer>
+            <button class="dropBtn" onclick="toggleNav()">V</button>
+        </div>
+
+        <div id="WebP" class="tabContent">
+            <h2>Web Publishing Assignment 2</h2>
+            <img src="images/webp1.jpg" alt="screenshot 1">
+            <img src="images/webp2.jpg" alt="screenshot 2">
+            <img src="images/webp3.jpg" alt="screenshot 3">
+            <img src="images/webp4.jpg" alt="screenshot 4">
+            <img src="images/webp5.jpg" alt="screenshot 5">
+            <p> We were tasked to work in groups of 5 to create a website for a non-existent or currently existing company.</p>
+            <p>My group created a false company to target on, the objective was to create a website that allowed consumers to order from nearby branches for delivery or prior to visiting a branch.</p>
+            <h3>My Contributions</h3>
+            <ul>
+                <li>
+                    Order webpage
+                    <ul>
+                        <li>Main order page, where the consumer can view the different items that they can order</li>
+                        <li>Check-out page, where the consumer can view the total cost of the selected items</li>
+                        <li>Payment page, where the consumer selects if they are eating in or want delivery</li>
+                    </ul>
+                </li>
+                <li>
+                    Navigation Bar
+                    <ul>
+                        <li>Allowed the consumer to navigate between each webpage</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <div id="Dsn2" class="tabContent">
+            <h2>Database and Server Networking Assignment 2</h2>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/-WO5E5OIoO0?si=2FAMnwexfE2aZos_" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <p>This is an individual assignment where we had to make an online quiz game that is linked to Amazon Web Sevices (AWS) Database</p>
+            <h2>Programming Lanuages</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>MySQL</li>
+                <li>PHP</li>
+            </ul>
+        </div>
+        <div id="WebDev1" class="tabContent">
+            <h2>Web Development Assignment 1</h2>
+            <img src="images/webDev.jpg" alt="screenshot 1">
+            <p>This was an individual assignment where we were tasked to create a personal website using only HTML and CSS</p>
+        </div>
+        <div id="WebDev2" class="tabContent">
+            <h2>Web Development Assignment 2</h2>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/w5HXjeteQ5o?si=1A8p6dgebTXTfD4P" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <p>This was an individual assignment where we had to make an interactive JavaScript website that had only one webpage</p>
+        </div>
+        <div id="2D1" class="tabContent">
+            <h2>2D Game Engine Application Assignment 1</h2>
+            <img src="images/2dgen1.jpg" alt="screenshot 1">
+            <img src="images/2dgen1_1.jpg" alt="screenshot 2">
+            <p>This was an individual assignment where we were tasked to create an isometric game</p>
+        </div>
+        <div id="2D2" class="tabContent">
+            <h2>2D Game Engine Application Assignment 2</h2>
+            <img src="images/2dgen2.jpg" alt="screenshot 1">
+            <p>This was an individual assignment where we were tasked to create a platformer RPG game</p>
+        </div>
+        <div id="2DGameProject" class="tabContent">
+            <h2>2D Game Project</h2>
+            <img src="images/2dproj.jpg" alt="screenshot 1">
+            <img src="images/2dproj1.jpg" alt="screenshot 2">
+            <p>This was a group studio project. We were given 2 weeks to create a game that spread awareness on a given topic</p>
+            <h3>My Contributions</h3>
+            <ul>
+                <li>Inventory System</li>
+                <li>Crafting System</li>
+                <li>Loading Screen</li>
+                <li>Login System</li>
+            </ul>
+        </div>
+        <div id="3DGameProject" class="tabContent">
+            <h2>3D Game Project</h2>
+            <video width="560" height="315" controls>
+                <source src="images/WIU4_GameTrailer.mp4" type="video/mp4">
+            </video>
+            <p>This was a group studio project, we were given 2 weeks to create a survival game.</p>
+            <h3>My Contributions</h3>
+            <ul>
+                <li>Inventory and player hotbar</li>
+                <li>Crafting</li>
+                <li>Dialogue</li>
+                <li>Quest</li>
+            </ul>
+        </div>
+        <div id="FYP" class="tabContent">
+            <h2>Final Year Project</h2>
+            <video width="560" height="315" controls>
+                <source src="images/Vestige.mp4" type="video/mp4">
+            </video>
+            <p>For my Final Year Project (FYP), I was assigned to work in a group of 6 students to participate in a compeition while using Unreal Engine. Thus, Vestige, a horror puzzle game, was made within the span of 12 weeks.</p>
+            <h3>My Contributions</h3>
+            <ul>
+                <li>Inventory and player hotbar</li>
+                <li>Environment Interactables</li>
+                <li>Dialogue</li>
+                <li>Player Diary</li>
+                <li>Puzzle System</li>
+                <li>Main Game HUD UI</li>
+            </ul>
+        </div>
     </div>
+    <footer>
+        <h1>Showcase</h1>
+    </footer>
 </body>
 </html>

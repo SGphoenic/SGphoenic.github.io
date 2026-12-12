@@ -1,0 +1,443 @@
+/* =========================================================
+   Theme polish for About Me, Showcase and Education.
+   Loaded after style.css; keeps the original layout and only
+   refines colours, type, spacing and hover states.
+   The home page does not load this file.
+   ========================================================= */
+
+:root {
+	--bg: #121212;
+	--panel: #181818;
+	--panel-hover: #282828;
+	--row-hover: rgba(255, 255, 255, 0.08);
+	--text: #fff;
+	--muted: #b3b3b3;
+	--accent: #1ed760;
+	--accent-hover: #3be477;
+	--radius: 8px;
+	--sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+	font-family: var(--sans);
+	scrollbar-width: thin;
+	scrollbar-color: #4d4d4d transparent;
+}
+
+body {
+	background: #000;
+	background-image: linear-gradient(180deg, #1f3a2b 0%, #121212 45%, #000 100%);
+	background-attachment: fixed;
+	color: var(--text);
+	line-height: 1.55;
+}
+
+h1,
+h2,
+h3,
+.feature h1 {
+	color: var(--text);
+	font-weight: 800;
+	letter-spacing: -0.02em;
+}
+
+/* ---------- Top navigation ---------- */
+.header,
+.header ul {
+	background-color: #000;
+}
+
+.header {
+	box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06);
+	text-transform: none;
+}
+
+.header li a {
+	color: var(--muted);
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	transition: color 0.2s, background-color 0.2s;
+}
+
+.header li a:hover,
+.header .menu-btn:hover {
+	background-color: var(--panel-hover);
+	color: var(--text);
+}
+
+.header .menu-icon .navicon,
+.header .menu-icon .navicon:before,
+.header .menu-icon .navicon:after {
+	background: var(--text);
+}
+
+/* ---------- Shared panel area ---------- */
+.container {
+	gap: 8px;
+	padding: 8px;
+}
+
+/* ---------- About Me ---------- */
+#Skills,
+#Info {
+	background-color: var(--panel);
+	border-radius: var(--radius);
+	padding: 24px;
+	margin: 0;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+#Skills {
+	min-width: 230px;
+}
+
+#Skills h2,
+#Info h2 {
+	margin-top: 0;
+	font-size: 1.6rem;
+}
+
+#Skills h4 {
+	margin: 24px 0 8px;
+	padding-bottom: 8px;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+	color: var(--muted);
+	font-size: 0.75rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+}
+
+#Skills ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	counter-reset: skill;
+}
+
+#Skills li {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	padding: 6px 10px;
+	border-radius: 4px;
+	counter-increment: skill;
+	transition: background-color 0.15s;
+}
+
+#Skills li::before {
+	content: counter(skill);
+	width: 18px;
+	text-align: right;
+	color: var(--muted);
+	font-size: 0.85rem;
+	font-variant-numeric: tabular-nums;
+}
+
+#Skills li:hover {
+	background-color: var(--row-hover);
+	color: var(--accent);
+}
+
+#Info p {
+	color: var(--muted);
+	font-size: 1.05rem;
+	max-width: 70ch;
+}
+
+/* ---------- Showcase ---------- */
+.tabNav {
+	background-color: var(--panel);
+	border-radius: var(--radius);
+	padding: 12px;
+	min-width: 250px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.tabNav button {
+	color: var(--muted);
+	font-size: 0.95rem;
+	font-weight: 600;
+	text-align: left;
+	padding: 12px 16px;
+	margin: 2px 0;
+	border-radius: 6px;
+	transition: background-color 0.2s, color 0.2s;
+}
+
+.tabNav button:hover {
+	background-color: var(--panel-hover);
+	color: var(--text);
+}
+
+.tabNav button.active {
+	background-color: var(--accent);
+	color: #000;
+	font-weight: 800;
+}
+
+.tabNav button.active:hover {
+	background-color: var(--accent-hover);
+}
+
+.tabContent {
+	margin: 0;
+	padding: 24px 28px 48px;
+	background-color: var(--panel);
+	border-radius: var(--radius);
+	color: var(--muted);
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.tabContent h2 {
+	margin-top: 0;
+	font-size: 1.8rem;
+	color: var(--text);
+}
+
+.tabContent h3 {
+	margin-top: 28px;
+}
+
+.tabContent p {
+	max-width: 75ch;
+	font-size: 1rem;
+}
+
+.tabContent li {
+	margin: 4px 0;
+}
+
+.tabContent li::marker {
+	color: var(--accent);
+}
+
+.tabContent img {
+	display: inline-block;
+	width: calc(50% - 12px);
+	min-width: 240px;
+	max-width: 100%;
+	height: auto;
+	margin: 0 8px 8px 0;
+	border-radius: 6px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+	vertical-align: top;
+	transition: transform 0.2s;
+}
+
+.tabContent img:hover {
+	transform: scale(1.02);
+}
+
+.tabContent iframe,
+.tabContent video {
+	display: block;
+	width: 100%;
+	max-width: 800px;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	border: 0;
+	border-radius: var(--radius);
+	background: #000;
+	margin: 8px 0 16px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* ---------- Education ---------- */
+header h1 {
+	color: var(--text);
+	font-size: clamp(2rem, 5vw, 3.5rem);
+	margin: 32px 0 16px;
+}
+
+#schools a {
+	padding: 12px;
+	border-radius: var(--radius);
+	background: var(--panel);
+	transition: background-color 0.2s;
+}
+
+#schools a:hover {
+	background: var(--panel-hover);
+}
+
+#tab-folder > :last-child,
+#tab-folder > .tab-content:target {
+	color: var(--muted);
+}
+
+.tab-content {
+	margin: 16px;
+	padding: 24px;
+	background: var(--panel);
+	border-radius: var(--radius);
+}
+
+.tab-content h1,
+.tab-content h2 {
+	color: var(--text);
+}
+
+.tab-content h2 {
+	color: var(--accent);
+}
+
+#primary table,
+#poly table,
+#poly tr {
+	border: 0;
+	border-collapse: collapse;
+}
+
+.tab-content td {
+	padding: 10px 16px;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+	text-align: left;
+}
+
+.tab-content tr:first-child td {
+	color: var(--text);
+	font-size: 0.75rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+}
+
+.tab-content tr:hover td {
+	background: var(--row-hover);
+}
+
+.tab-content iframe {
+	max-width: 100%;
+	border-radius: var(--radius);
+}
+
+#topButton {
+	display: inline-block;
+	margin: 16px;
+	padding: 10px 24px;
+	border-radius: 999px;
+	background-color: var(--accent);
+	color: #000;
+	font-weight: 800;
+	text-transform: none;
+}
+
+#topButton:hover {
+	background-color: var(--accent-hover);
+}
+
+/* ---------- Bottom bar ---------- */
+footer {
+	display: flex;
+	align-items: center;
+	background-color: #000;
+	border-top: 1px solid rgba(255, 255, 255, 0.08);
+	padding: 0 24px;
+}
+
+footer h1 {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0;
+	font-size: 1.1rem;
+	font-weight: 700;
+	letter-spacing: 0;
+}
+
+footer h1::before {
+	content: "";
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: var(--accent);
+	box-shadow: 0 0 12px var(--accent);
+}
+
+/* The collapse button is only needed on phones */
+@media (min-width: 541px) {
+	.tabNav .dropBtn {
+		display: none;
+	}
+}
+
+/* ---------- Tablet ---------- */
+@media (min-width: 541px) and (max-width: 800px) {
+	.tabNav {
+		min-width: 190px;
+	}
+
+	.tabNav button {
+		font-size: 0.85rem;
+		padding: 10px 12px;
+	}
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 540px) {
+	.header .menu li a {
+		padding: 16px 20px;
+		font-size: 1rem;
+	}
+
+	.container {
+		gap: 8px;
+	}
+
+	#Skills,
+	#Info {
+		width: 100%;
+	}
+
+	.tabNav {
+		width: 100%;
+		min-width: 0;
+		border-radius: var(--radius);
+		align-items: flex-start;
+	}
+
+	.tabNav button.active {
+		display: block;
+	}
+
+	.tabNav .dropBtn {
+		display: grid;
+		place-items: center;
+		width: 40px;
+		height: 40px;
+		min-width: 40px;
+		margin: 2px 0 0 8px;
+		padding: 0;
+		border: 0;
+		border-radius: 50%;
+		background: var(--panel-hover);
+		color: var(--text);
+		font-weight: 700;
+		cursor: pointer;
+	}
+
+	.tabContent {
+		width: 100%;
+	}
+
+	.tabContent {
+		padding: 20px 16px 48px;
+	}
+
+	.tabContent img {
+		width: 100%;
+		min-width: 0;
+		margin-right: 0;
+	}
+
+	footer {
+		padding: 0 16px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	* {
+		transition: none !important;
+	}
+}

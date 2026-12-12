@@ -1,125 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Welcome</title>
     <link href="css/style.css" rel="stylesheet">
-    <script src="script/script.js" defer></script>
+    <!--Stuff-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body id="home">
-    <div class="app">
-        <aside class="sidebar">
-            <nav class="panel main-nav" aria-label="Main">
-                <a class="brand" href="index.html"><span class="brand-mark">AA</span><span class="brand-name">Ashley Ann</span></a>
+<body id="landing">
+    <div id="profile-card">
+        <div id="content">
+            <picture>
+                <source srcset="images/profile_small.jpg" media="(max-width: 800px)">
+                <source srcset="images/profile.jpeg" media="(min-width: 801px)">
+                <source srcset="images/profile_small.jpg">
+                <img src="images/profile_small.jpg" alt="Profile Picture">
+            </picture>
+            <a href="https://globalgamejam.org/users/ak24" target="_blank">
+                <img src="images/ggj.png" alt="View my GGJ projects">
+            </a>
+            <a href="https://www.linkedin.com/in/ashley-k-123aa7321/4" target="_blank">
+                <img src="images/linkedIn.png" alt="Follow me on LinkedIn">
+            </a>
+            <h1>Hello. I'm Ashley Ann.</h1>
+        </div>
+            <nav>
                 <ul>
-                <li><a href="index.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg><span>Home</span></a></li>
-                <li><a href="aboutme.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.5-9 5.5V22h18v-2.5C21 16.5 17 14 12 14z"/></svg><span>About Me</span></a></li>
-                <li><a href="showcase.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></svg><span>Showcase</span></a></li>
+                    <li><a href="aboutme.html">     About Me        </a></li>
+                    <li><a href="showcase.html">    Showcase        </a></li>
                 </ul>
             </nav>
-            <section class="panel library" aria-label="Projects">
-                <h2 class="library-title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h2v18H4zm5 0h2v18H9zm5.5 1.3 1.9-.7 5.6 16.1-1.9.7z"/></svg><span>Your Library</span></h2>
-                <ul class="library-list">
-                <li><a href="showcase.html#WebP" data-project-link="WebP"><span class="thumb"><img src="images/webp1.jpg" alt="" loading="lazy"></span><span class="lib-text"><strong>Web Publishing</strong><small>Group project</small></span></a></li>
-                <li><a href="showcase.html#Dsn2" data-project-link="Dsn2"><span class="thumb tile t-1">DB</span><span class="lib-text"><strong>Database and Server Networking</strong><small>Solo project</small></span></a></li>
-                <li><a href="showcase.html#WebDev1" data-project-link="WebDev1"><span class="thumb"><img src="images/webDev.jpg" alt="" loading="lazy"></span><span class="lib-text"><strong>Web Development 1</strong><small>Solo project</small></span></a></li>
-                <li><a href="showcase.html#WebDev2" data-project-link="WebDev2"><span class="thumb tile t-2">JS</span><span class="lib-text"><strong>Web Development 2</strong><small>Solo project</small></span></a></li>
-                <li><a href="showcase.html#2D1" data-project-link="2D1"><span class="thumb"><img src="images/2dgen1.jpg" alt="" loading="lazy"></span><span class="lib-text"><strong>2D Game Engine 1</strong><small>Solo project</small></span></a></li>
-                <li><a href="showcase.html#2D2" data-project-link="2D2"><span class="thumb"><img src="images/2dgen2.jpg" alt="" loading="lazy"></span><span class="lib-text"><strong>2D Game Engine 2</strong><small>Solo project</small></span></a></li>
-                <li><a href="showcase.html#2DGameProject" data-project-link="2DGameProject"><span class="thumb"><img src="images/2dproj.jpg" alt="" loading="lazy"></span><span class="lib-text"><strong>2D Game Project</strong><small>Group project</small></span></a></li>
-                <li><a href="showcase.html#3DGameProject" data-project-link="3DGameProject"><span class="thumb tile t-3">3D</span><span class="lib-text"><strong>3D Game Project</strong><small>Group project</small></span></a></li>
-                <li><a href="showcase.html#FYP" data-project-link="FYP"><span class="thumb tile t-4">FYP</span><span class="lib-text"><strong>Final Year Project</strong><small>Vestige</small></span></a></li>
-                </ul>
-            </section>
-        </aside>
-        <main class="main" id="main">
-            <header class="hero hero-green">
-                <picture class="hero-art round">
-                    <source srcset="images/profile_small.jpg" media="(max-width: 800px)">
-                    <source srcset="images/profile.jpeg" media="(min-width: 801px)">
-                    <source srcset="images/profile_small.jpg">
-                    <img src="images/profile_small.jpg" alt="Profile Picture">
-                </picture>
-                <div class="hero-text">
-                    <span class="eyebrow">Portfolio</span>
-                    <h1>Hello. I'm Ashley Ann.</h1>
-                    <p class="meta">Game Development and Technology</p>
-                </div>
-            </header>
-            <div class="content">
-                <div class="actions">
-                    <a class="play-btn" href="showcase.html" aria-label="Open my showcase"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></a>
-                    <a class="pill" href="aboutme.html">About Me</a>
-                    <a class="icon-link" href="https://globalgamejam.org/users/ak24" target="_blank" rel="noopener"><img src="images/ggj.png" alt="View my GGJ projects"></a>
-                    <a class="icon-link" href="https://www.linkedin.com/in/ashley-k-123aa7321/4" target="_blank" rel="noopener"><img src="images/linkedIn.png" alt="Follow me on LinkedIn"></a>
-                </div>
-
-                <h2 class="section-title" id="greeting">Welcome</h2>
-                <div class="quick-grid">
-                    <a class="quick" href="aboutme.html"><span class="tile t-5"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.5-9 5.5V22h18v-2.5C21 16.5 17 14 12 14z"/></svg></span><strong>About Me</strong></a>
-                    <a class="quick" href="showcase.html"><span class="tile t-1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></svg></span><strong>Showcase</strong></a>
-                </div>
-
-                <div class="section-head">
-                    <h2 class="section-title">Jump back in</h2>
-                    <a class="see-all" href="showcase.html">Show all</a>
-                </div>
-                <div class="grid">
-                    <a class="card" href="showcase.html#FYP">
-                        <div class="cover-wrap"><span class="cover tile t-4">FYP</span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>Final Year Project</strong>
-                        <small>Vestige</small>
-                    </a>
-                    <a class="card" href="showcase.html#3DGameProject">
-                        <div class="cover-wrap"><span class="cover tile t-3">3D</span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>3D Game Project</strong>
-                        <small>Group project</small>
-                    </a>
-                    <a class="card" href="showcase.html#2DGameProject">
-                        <div class="cover-wrap"><span class="cover"><img src="images/2dproj.jpg" alt="" loading="lazy"></span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>2D Game Project</strong>
-                        <small>Group project</small>
-                    </a>
-                    <a class="card" href="showcase.html#2D2">
-                        <div class="cover-wrap"><span class="cover"><img src="images/2dgen2.jpg" alt="" loading="lazy"></span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>2D Game Engine 2</strong>
-                        <small>Solo project</small>
-                    </a>
-                    <a class="card" href="showcase.html#2D1">
-                        <div class="cover-wrap"><span class="cover"><img src="images/2dgen1.jpg" alt="" loading="lazy"></span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>2D Game Engine 1</strong>
-                        <small>Solo project</small>
-                    </a>
-                    <a class="card" href="showcase.html#WebDev2">
-                        <div class="cover-wrap"><span class="cover tile t-2">JS</span><span class="card-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></div>
-                        <strong>Web Development 2</strong>
-                        <small>Solo project</small>
-                    </a>
-                </div>
-            </div>
-        </main>
-        <footer class="player">
-            <div class="now-playing">
-                <img src="images/profile_small.jpg" alt="">
-                <div>
-                    <strong id="np-title">Ashley Ann</strong>
-                    <small id="np-sub">Game Development and Technology</small>
-                </div>
-            </div>
-            <div class="controls">
-                <div class="buttons">
-                    <button type="button" class="ctrl" id="prevBtn" aria-label="Previous"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zm3.5 7L19 5v14z"/></svg></button>
-                    <button type="button" class="ctrl ctrl-main" id="playBtn" aria-label="Play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>
-                    <button type="button" class="ctrl" id="nextBtn" aria-label="Next"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM5 5l9.5 7L5 19z"/></svg></button>
-                </div>
-                <div class="progress" aria-hidden="true"><span id="progressFill"></span></div>
-            </div>
-            <div class="socials">
-                <a href="https://globalgamejam.org/users/ak24" target="_blank" rel="noopener"><img src="images/ggj.png" alt="View my GGJ projects"></a>
-                <a href="https://www.linkedin.com/in/ashley-k-123aa7321/4" target="_blank" rel="noopener"><img src="images/linkedIn.png" alt="Follow me on LinkedIn"></a>
-            </div>
-        </footer>
     </div>
 </body>
 </html>
