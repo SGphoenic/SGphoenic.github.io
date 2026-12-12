@@ -404,8 +404,15 @@ h3,
 	font-size: 0.85rem;
 }
 
-/* Coloured covers for projects with no screenshot */
+#projectList,
+#projectPages {
+	display: contents;
+}
+
+/* Coloured covers for projects with no screenshot (colour set in data.js) */
 .tile {
+	background-color: #333;
+	background-image: linear-gradient(135deg, rgba(0, 0, 0, 0.1), rgba(255, 255, 255, 0.3));
 	display: grid;
 	place-items: center;
 	color: #fff;
@@ -413,10 +420,6 @@ h3,
 	font-size: 0.8rem;
 }
 
-.t-1 { background: linear-gradient(135deg, #0d7377, #14a085); }
-.t-2 { background: linear-gradient(135deg, #e8115b, #f59b23); }
-.t-3 { background: linear-gradient(135deg, #1e3264, #509bf5); }
-.t-4 { background: linear-gradient(135deg, #3a0a84, #733af7); }
 
 .tabContent {
 	margin: 0;

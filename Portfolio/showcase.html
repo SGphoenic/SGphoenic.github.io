@@ -5,6 +5,8 @@
     <!--Stuff-->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="script/data.js" defer></script>
+    <script src="script/render.js" defer></script>
     <script src="script/script.js" defer></script>
     <link href="css/style.css" rel="stylesheet">
     <link href="css/theme.css" rel="stylesheet">
@@ -35,203 +37,12 @@
                         <button type="button" class="chip" data-filter="web">Web</button>
                     </div>
                 </div>
-                <button class="tabBtn" onclick="openTab(event, 'WebP')" id="defaultOpen" data-kind="web">
-                    <span class="lib-cover"><img src="images/webp1.jpg" alt=""></span>
-                    <span class="lib-text"><span class="lib-title">Web Publishing</span><span class="lib-sub">Web &middot; Group project</span></span>
-                </button>
-                <button class="tabBtn" onclick="openTab(event, 'Dsn2')" data-kind="web">
-                    <span class="lib-cover tile t-1">DB</span>
-                    <span class="lib-text"><span class="lib-title">Database and Server Networking</span><span class="lib-sub">Web &middot; Solo project</span></span>
-                </button>
-                <button class="tabBtn" onclick="openTab(event, 'WebDev1')" data-kind="web">
-                    <span class="lib-cover"><img src="images/webDev.jpg" alt=""></span>
-                    <span class="lib-text"><span class="lib-title">Web Development 1</span><span class="lib-sub">Web &middot; Solo project</span></span>
-                </button>
-                <button class="tabBtn" onclick="openTab(event, 'WebDev2')" data-kind="web">
-                    <span class="lib-cover tile t-2">JS</span>
-                    <span class="lib-text"><span class="lib-title">Web Development 2</span><span class="lib-sub">Web &middot; Solo project</span></span>
-                </button>
-                <button class="tabBtn" onclick="openTab(event, '2D1')" data-kind="game">
-                    <span class="lib-cover"><img src="images/2dgen1.jpg" alt=""></span>
-                    <span class="lib-text"><span class="lib-title">2D Game Engine 1</span><span class="lib-sub">Game &middot; Solo project</span></span>
-                </button>
-                <button class="tabBtn" onclick="openTab(event, '2D2')" data-kind="game">
-                    <span class="lib-cover"><img src="images/2dgen2.jpg" alt=""></span>
-                    <span class="lib-text"><span class="lib-title">2D Game Engine 2</span><span class="lib-sub">Game &middot; Solo project</span></span>
-                </button>
-                <button class="tabBtn" onclick="openTab(event, '2DGameProject')" data-kind="game">
-                    <span class="lib-cover"><img src="images/2dproj.jpg" alt=""></span>
-                    <span class="lib-text"><span class="lib-title">2D Game Project</span><span class="lib-sub">Game &middot; Group project</span></span>
-                </button>
-                <button class="tabBtn" onclick="openTab(event, '3DGameProject')" data-kind="game">
-                    <span class="lib-cover tile t-3">3D</span>
-                    <span class="lib-text"><span class="lib-title">3D Game Project</span><span class="lib-sub">Game &middot; Group project</span></span>
-                </button>
-                <button class="tabBtn" onclick="openTab(event, 'FYP')" data-kind="game">
-                    <span class="lib-cover tile t-4">FYP</span>
-                    <span class="lib-text"><span class="lib-title">Final Year Project</span><span class="lib-sub">Game &middot; Group project</span></span>
-                </button>
+                <div id="projectList"><!-- filled in from script/data.js --></div>
             </div>
             <button class="dropBtn" onclick="toggleNav()">V</button>
         </div>
 
-        <div id="WebP" class="tabContent">
-            <header class="projHead">
-                <span class="proj-cover"><img src="images/webp1.jpg" alt=""></span>
-                <div>
-                    <span class="eyebrow">Web &middot; Group project</span>
-                    <h2>Web Publishing Assignment 2</h2>
-                </div>
-            </header>
-            <img src="images/webp1.jpg" alt="screenshot 1">
-            <img src="images/webp2.jpg" alt="screenshot 2">
-            <img src="images/webp3.jpg" alt="screenshot 3">
-            <img src="images/webp4.jpg" alt="screenshot 4">
-            <img src="images/webp5.jpg" alt="screenshot 5">
-            <p> We were tasked to work in groups of 5 to create a website for a non-existent or currently existing company.</p>
-            <p>My group created a false company to target on, the objective was to create a website that allowed consumers to order from nearby branches for delivery or prior to visiting a branch.</p>
-            <h3>My Contributions</h3>
-            <ul>
-                <li>
-                    Order webpage
-                    <ul>
-                        <li>Main order page, where the consumer can view the different items that they can order</li>
-                        <li>Check-out page, where the consumer can view the total cost of the selected items</li>
-                        <li>Payment page, where the consumer selects if they are eating in or want delivery</li>
-                    </ul>
-                </li>
-                <li>
-                    Navigation Bar
-                    <ul>
-                        <li>Allowed the consumer to navigate between each webpage</li>
-                    </ul>
-                </li>
-            </ul>
-        </div>
-        <div id="Dsn2" class="tabContent">
-            <header class="projHead">
-                <span class="proj-cover tile t-1">DB</span>
-                <div>
-                    <span class="eyebrow">Web &middot; Solo project</span>
-                    <h2>Database and Server Networking Assignment 2</h2>
-                </div>
-            </header>
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/-WO5E5OIoO0?si=2FAMnwexfE2aZos_" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            <p>This is an individual assignment where we had to make an online quiz game that is linked to Amazon Web Sevices (AWS) Database</p>
-            <h2>Programming Lanuages</h2>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>MySQL</li>
-                <li>PHP</li>
-            </ul>
-        </div>
-        <div id="WebDev1" class="tabContent">
-            <header class="projHead">
-                <span class="proj-cover"><img src="images/webDev.jpg" alt=""></span>
-                <div>
-                    <span class="eyebrow">Web &middot; Solo project</span>
-                    <h2>Web Development Assignment 1</h2>
-                </div>
-            </header>
-            <img src="images/webDev.jpg" alt="screenshot 1">
-            <p>This was an individual assignment where we were tasked to create a personal website using only HTML and CSS</p>
-        </div>
-        <div id="WebDev2" class="tabContent">
-            <header class="projHead">
-                <span class="proj-cover tile t-2">JS</span>
-                <div>
-                    <span class="eyebrow">Web &middot; Solo project</span>
-                    <h2>Web Development Assignment 2</h2>
-                </div>
-            </header>
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/w5HXjeteQ5o?si=1A8p6dgebTXTfD4P" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            <p>This was an individual assignment where we had to make an interactive JavaScript website that had only one webpage</p>
-        </div>
-        <div id="2D1" class="tabContent">
-            <header class="projHead">
-                <span class="proj-cover"><img src="images/2dgen1.jpg" alt=""></span>
-                <div>
-                    <span class="eyebrow">Game &middot; Solo project</span>
-                    <h2>2D Game Engine Application Assignment 1</h2>
-                </div>
-            </header>
-            <img src="images/2dgen1.jpg" alt="screenshot 1">
-            <img src="images/2dgen1_1.jpg" alt="screenshot 2">
-            <p>This was an individual assignment where we were tasked to create an isometric game</p>
-        </div>
-        <div id="2D2" class="tabContent">
-            <header class="projHead">
-                <span class="proj-cover"><img src="images/2dgen2.jpg" alt=""></span>
-                <div>
-                    <span class="eyebrow">Game &middot; Solo project</span>
-                    <h2>2D Game Engine Application Assignment 2</h2>
-                </div>
-            </header>
-            <img src="images/2dgen2.jpg" alt="screenshot 1">
-            <p>This was an individual assignment where we were tasked to create a platformer RPG game</p>
-        </div>
-        <div id="2DGameProject" class="tabContent">
-            <header class="projHead">
-                <span class="proj-cover"><img src="images/2dproj.jpg" alt=""></span>
-                <div>
-                    <span class="eyebrow">Game &middot; Group project</span>
-                    <h2>2D Game Project</h2>
-                </div>
-            </header>
-            <img src="images/2dproj.jpg" alt="screenshot 1">
-            <img src="images/2dproj1.jpg" alt="screenshot 2">
-            <p>This was a group studio project. We were given 2 weeks to create a game that spread awareness on a given topic</p>
-            <h3>My Contributions</h3>
-            <ul>
-                <li>Inventory System</li>
-                <li>Crafting System</li>
-                <li>Loading Screen</li>
-                <li>Login System</li>
-            </ul>
-        </div>
-        <div id="3DGameProject" class="tabContent">
-            <header class="projHead">
-                <span class="proj-cover tile t-3">3D</span>
-                <div>
-                    <span class="eyebrow">Game &middot; Group project</span>
-                    <h2>3D Game Project</h2>
-                </div>
-            </header>
-            <video width="560" height="315" controls>
-                <source src="images/WIU4_GameTrailer.mp4" type="video/mp4">
-            </video>
-            <p>This was a group studio project, we were given 2 weeks to create a survival game.</p>
-            <h3>My Contributions</h3>
-            <ul>
-                <li>Inventory and player hotbar</li>
-                <li>Crafting</li>
-                <li>Dialogue</li>
-                <li>Quest</li>
-            </ul>
-        </div>
-        <div id="FYP" class="tabContent">
-            <header class="projHead">
-                <span class="proj-cover tile t-4">FYP</span>
-                <div>
-                    <span class="eyebrow">Game &middot; Group project</span>
-                    <h2>Final Year Project</h2>
-                </div>
-            </header>
-            <video width="560" height="315" controls>
-                <source src="images/Vestige.mp4" type="video/mp4">
-            </video>
-            <p>For my Final Year Project (FYP), I was assigned to work in a group of 6 students to participate in a compeition while using Unreal Engine. Thus, Vestige, a horror puzzle game, was made within the span of 12 weeks.</p>
-            <h3>My Contributions</h3>
-            <ul>
-                <li>Inventory and player hotbar</li>
-                <li>Environment Interactables</li>
-                <li>Dialogue</li>
-                <li>Player Diary</li>
-                <li>Puzzle System</li>
-                <li>Main Game HUD UI</li>
-            </ul>
-        </div>
+        <div id="projectPages"><!-- filled in from script/data.js --></div>
     </div>
     <footer>
         <h1>Showcase</h1>
