@@ -159,53 +159,194 @@ h3,
 	max-width: 70ch;
 }
 
-/* ---------- Showcase ---------- */
+/* ---------- Showcase: library list + project page ---------- */
 .tabNav {
 	background-color: var(--panel);
 	border-radius: var(--radius);
-	padding: 12px;
-	min-width: 250px;
+	padding: 8px;
+	width: clamp(260px, 26%, 360px);
+	min-width: 260px;
+	flex-shrink: 0;
 	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
-.tabNav button {
-	color: var(--muted);
-	font-size: 0.95rem;
-	font-weight: 600;
-	text-align: left;
-	padding: 12px 16px;
-	margin: 2px 0;
-	border-radius: 6px;
-	transition: background-color 0.2s, color 0.2s;
+.libHead {
+	padding: 8px 8px 12px;
 }
 
-.tabNav button:hover {
-	background-color: var(--panel-hover);
+.libHead h2 {
+	margin: 4px 0 14px;
+	font-size: 1rem;
+	font-weight: 700;
+	color: var(--text);
+	letter-spacing: 0;
+}
+
+.chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.tabNav button.chip {
+	width: auto;
+	margin: 0;
+	padding: 6px 14px;
+	border-radius: 999px;
+	background: #2a2a2a;
+	color: var(--text);
+	font-size: 0.85rem;
+	font-weight: 500;
+	transition: background-color 0.2s;
+}
+
+.tabNav button.chip:hover {
+	background: #333;
+}
+
+.tabNav button.chip.active {
+	background: var(--text);
+	color: #000;
+}
+
+.tabNav button.tabBtn {
+	display: grid;
+	grid-template-columns: 48px minmax(0, 1fr);
+	align-items: center;
+	gap: 12px;
+	width: 100%;
+	margin: 0;
+	padding: 8px;
+	border-radius: 6px;
+	background: transparent;
+	color: var(--text);
+	font-size: 1rem;
+	font-weight: 400;
+	text-align: left;
+	transition: background-color 0.15s;
+}
+
+.tabNav button.tabBtn:hover {
+	background: var(--row-hover);
+}
+
+.tabNav button.tabBtn.active {
+	background: rgba(255, 255, 255, 0.12);
 	color: var(--text);
 }
 
-.tabNav button.active {
-	background-color: var(--accent);
-	color: #000;
-	font-weight: 800;
+.tabNav button.tabBtn.active .lib-title {
+	color: var(--accent);
 }
 
-.tabNav button.active:hover {
-	background-color: var(--accent-hover);
+.tabNav button.tabBtn.filtered-out {
+	display: none;
 }
+
+.lib-cover {
+	width: 48px;
+	height: 48px;
+	border-radius: 4px;
+	overflow: hidden;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.lib-cover img,
+.proj-cover img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.lib-text {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.lib-title,
+.lib-sub {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.lib-title {
+	font-weight: 500;
+}
+
+.lib-sub {
+	color: var(--muted);
+	font-size: 0.85rem;
+}
+
+/* Coloured covers for projects with no screenshot */
+.tile {
+	display: grid;
+	place-items: center;
+	color: #fff;
+	font-weight: 800;
+	font-size: 0.8rem;
+}
+
+.t-1 { background: linear-gradient(135deg, #0d7377, #14a085); }
+.t-2 { background: linear-gradient(135deg, #e8115b, #f59b23); }
+.t-3 { background: linear-gradient(135deg, #1e3264, #509bf5); }
+.t-4 { background: linear-gradient(135deg, #3a0a84, #733af7); }
 
 .tabContent {
 	margin: 0;
-	padding: 24px 28px 48px;
+	padding: 0 28px 48px;
 	background-color: var(--panel);
 	border-radius: var(--radius);
 	color: var(--muted);
 	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+	flex: 1;
+	min-width: 0;
+}
+
+.projHead {
+	text-align: left;
+	display: flex;
+	align-items: flex-end;
+	gap: 24px;
+	margin: 0 -28px 24px;
+	padding: 48px 28px 24px;
+	border-radius: var(--radius) var(--radius) 0 0;
+	background: linear-gradient(180deg, #2d5a40 0%, var(--panel) 100%);
+}
+
+.proj-cover {
+	width: clamp(120px, 18vw, 200px);
+	aspect-ratio: 1;
+	flex-shrink: 0;
+	border-radius: 6px;
+	overflow: hidden;
+	box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+	font-size: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.projHead > div {
+	min-width: 0;
+}
+
+.eyebrow {
+	color: var(--text);
+	font-size: 0.85rem;
+	font-weight: 600;
+}
+
+.tabContent .projHead h2 {
+	margin: 6px 0 0;
+	font-size: clamp(1.8rem, 4vw, 3.5rem);
+	font-weight: 900;
+	line-height: 1.05;
+	letter-spacing: -0.03em;
+	overflow-wrap: anywhere;
 }
 
 .tabContent h2 {
-	margin-top: 0;
-	font-size: 1.8rem;
 	color: var(--text);
 }
 
@@ -226,7 +367,7 @@ h3,
 	color: var(--accent);
 }
 
-.tabContent img {
+.tabContent > img {
 	display: inline-block;
 	width: calc(50% - 12px);
 	min-width: 240px;
@@ -239,7 +380,7 @@ h3,
 	transition: transform 0.2s;
 }
 
-.tabContent img:hover {
+.tabContent > img:hover {
 	transform: scale(1.02);
 }
 
@@ -396,12 +537,23 @@ footer h1::before {
 /* ---------- Tablet ---------- */
 @media (min-width: 541px) and (max-width: 800px) {
 	.tabNav {
-		min-width: 190px;
+		width: 220px;
+		min-width: 220px;
 	}
 
-	.tabNav button {
-		font-size: 0.85rem;
-		padding: 10px 12px;
+	.tabNav button.tabBtn {
+		grid-template-columns: 40px minmax(0, 1fr);
+		font-size: 0.9rem;
+	}
+
+	.lib-cover {
+		width: 40px;
+		height: 40px;
+	}
+
+	.projHead {
+		flex-direction: column;
+		align-items: flex-start;
 	}
 }
 
@@ -424,8 +576,8 @@ footer h1::before {
 		align-items: flex-start;
 	}
 
-	.tabNav button.active {
-		display: block;
+	.tabNav.collapsed .libHead {
+		display: none;
 	}
 
 	.tabNav .dropBtn {
@@ -446,13 +598,15 @@ footer h1::before {
 
 	.tabContent {
 		width: 100%;
+		padding: 0 16px 48px;
 	}
 
-	.tabContent {
-		padding: 20px 16px 48px;
+	.projHead {
+		margin: 0 -16px 20px;
+		padding: 32px 16px 20px;
 	}
 
-	.tabContent img {
+	.tabContent > img {
 		width: 100%;
 		min-width: 0;
 		margin-right: 0;
